@@ -16,6 +16,9 @@
         get isValid(){
             return this.width>0 && this.height>0
         }
+        get biggerthan(shape){
+            this.perimeter> shape.perimeter
+        }
 
        } 
        class square extends rectangle{
