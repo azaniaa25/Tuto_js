@@ -16,13 +16,16 @@ class Student {
     setNotes(notes){
         this.notes=notes
     }
+    canpass(){
+        return moyenne(this.notes)>=10
+    }
 
 }
 const azania= new Student("leonie","azania")
 const kylian= new Student("Fono","kylian")
 azania.setNotes([10,12,15,17])
 kylian.setNotes([10,14,12,13])
-console.log(azania,kylian)
+console.log(azania.canpass(),kylian.canpass())
 
     </script>
 </head>
