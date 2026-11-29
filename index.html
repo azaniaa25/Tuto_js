@@ -10,7 +10,14 @@
             this.width=width
             this.height=height
         }
+        get perimeter(){
+            return this.width*2++this.height*2
+        }
+        get isValid(){
+            return this.width>0 && this.height>0
+        }
        } 
+
     </script>
 </head>
 <body>
