@@ -5,35 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <script>
-        let sum=0
-        const moyenne = function(n){
-            for(let i=0; i<n.length; i++){
-             sum=sum+n[i]
-            }
-            return sum/4
+       class rectangle {
+        constructor (width, height) {
+            this.width=width
+            this.height=height
         }
-class Student {
-    ecole="lycee de minkan"
-    constructor (nom, prenom){
-        this.nom=nom
-        this.prenom=prenom
-
-    }
-
-    setNotes(notes){
-        this.notes=notes
-    }
-    canpass(){
-        return moyenne(this.notes)>=10
-    }
-
-}
-const azania= new Student("leonie","azania")
-const kylian= new Student("Fono","kylian")
-azania.setNotes([15,17,20,12])
-kylian.setNotes([10,14,12,13])
-console.log(azania.canpass(),kylian.canpass())
-
+       } 
     </script>
 </head>
 <body>
