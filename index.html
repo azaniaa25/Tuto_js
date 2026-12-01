@@ -21,17 +21,19 @@
             return this.width*this.height
         }
 
-      
-
-       } 
-     try{
+    function promptRectangle() {
+        
+      try{
          const width= parseInt(prompt("largeur"), 10)
       const height= parseInt(prompt("longueur "), 15)
       const r = new rectangle(width,height)
-      console.log(r.perimeter)
+      return r
      } catch (e){
+        throw new Error()
         console.log("impossoble de construire le rectangle ")
      }
+    }
+}
 
     </script>
 </head>
