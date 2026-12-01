@@ -7,7 +7,10 @@
     <script>
 
 const notes =[12,15,17,10,8,7]
-console.log(notes.map(note=>note*2))
+console.log(
+    notes.reduce((acc, note) => { return acc+note
+
+},0))
 
 
 
