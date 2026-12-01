@@ -24,10 +24,14 @@
       
 
        } 
-      const width= parseInt(prompt("largeur"), 10)
+     try{
+         const width= parseInt(prompt("largeur"), 10)
       const height= parseInt(prompt("longueur "), 15)
       const r = new rectangle(width,height)
       console.log(r.perimeter)
+     } catch (e){
+        console.log("impossoble de construire le rectangle ")
+     }
 
     </script>
 </head>
